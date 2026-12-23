@@ -1,3 +1,3 @@
-# Git and Github
+# Git
 
 This a presentation to show case working w/ git commands
